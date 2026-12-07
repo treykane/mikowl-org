@@ -1,0 +1,21 @@
+include = [
+  "404.html",
+  "apple-touch-icon.png",
+  "browserconfig.xml",
+  "crossdomain.xml",
+  "css/",
+  "favicon.ico",
+  "fonts/",
+  "humans.txt",
+  "img/",
+  "inc/",
+  "index.php",
+  "js/",
+  "robots.txt",
+]
+exclude = ["img/.gitignore"]
+check_pages = ["/", "/index.php"]
+docroot = ""
+build = ""
+build_dir = "."
+source_branch = "master"
